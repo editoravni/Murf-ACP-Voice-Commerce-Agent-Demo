@@ -1,0 +1,7 @@
+{
+  "name": "Zepto Voice Agent",
+  "description": "A conversational voice agent for Zepto, India's 10-minute grocery delivery service, featuring a real-time Indian English persona.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
